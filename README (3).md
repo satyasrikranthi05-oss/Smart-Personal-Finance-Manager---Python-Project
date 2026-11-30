@@ -1,6 +1,6 @@
-# 💰 Smart Personal Finance Manager
+# Smart Personal Finance Manager
 
-## 📌 Project Overview
+## Project Overview
 
 The **Smart Personal Finance Manager** is a console-based Python
 application designed to help users manage their personal finances
@@ -10,7 +10,7 @@ budgets, monitor spending, and generate financial reports.
 The application uses Python functions and text files to store and manage
 financial records without requiring an external database.
 
-## 🎯 Objectives
+## Objectives
 
 -   Track daily income and expenses.
 -   Maintain transaction history.
@@ -20,7 +20,7 @@ financial records without requiring an external database.
 -   Generate monthly financial reports.
 -   Encourage better financial planning and savings habits.
 
-## ✨ Features
+## Features
 
 ### 1. Add Income
 
@@ -58,14 +58,14 @@ Groups expenses by category, such as Food, Rent, Travel, and Shopping.
 Generates a report for a selected month, including income, expenses, and
 balance.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 -   **Programming Language:** Python
 -   **Modules:** `datetime`, `os`
 -   **Data Storage:** Text files
 -   **Interface:** Console-based application
 
-## 📂 Project Structure
+## Project Structure
 
 ``` text
 Smart-Personal-Finance-Manager/
@@ -79,7 +79,7 @@ Smart-Personal-Finance-Manager/
 The text files are created automatically when the application saves
 data.
 
-## ⚙️ Installation and Execution
+## Installation and Execution
 
 ### Step 1: Install Python
 
@@ -95,7 +95,7 @@ Open a terminal in the project folder.
 python main.py
 ```
 
-## 💾 Data Storage
+## Data Storage
 
 This project uses text files to store information:
 
@@ -109,7 +109,7 @@ Income|50000|Salary|2026-11-30
 Expense|2000|Food|2026-11-30
 ```
 
-## 📋 Main Menu
+##  Main Menu
 
 ``` text
 SMART PERSONAL FINANCE MANAGER
@@ -125,7 +125,7 @@ SMART PERSONAL FINANCE MANAGER
 9. Exit
 ```
 
-## ✅ Advantages
+##  Advantages
 
 -   Easy to use and understand.
 -   Does not require a database.
@@ -134,7 +134,7 @@ SMART PERSONAL FINANCE MANAGER
 -   Generates financial summaries and reports.
 -   Demonstrates practical Python programming concepts.
 
-## ⚠️ Limitations
+## Limitations
 
 -   Console-based interface only.
 -   No user authentication.
@@ -143,7 +143,7 @@ SMART PERSONAL FINANCE MANAGER
 -   The budget is a single stored amount and is not maintained
     separately for each month.
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 -   Add a graphical user interface using Tkinter.
 -   Add user login and authentication.
@@ -153,7 +153,7 @@ SMART PERSONAL FINANCE MANAGER
 -   Export financial reports to PDF or Excel.
 -   Maintain separate budgets for different months.
 
-## 🎓 Conclusion
+## Conclusion
 
 The Smart Personal Finance Manager is a simple Python application that
 helps users manage income, expenses, and monthly budgets. It
