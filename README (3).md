@@ -163,7 +163,3 @@ modules, and file handling.
 
 The project provides a foundation for developing more advanced personal
 finance management applications.
-
-------------------------------------------------------------------------
-
-**Developed using Python 🐍**
